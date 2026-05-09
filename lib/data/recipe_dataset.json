@@ -1,0 +1,244 @@
+[
+  {
+    "id": "r001",
+    "title": "Classic Tomato Pasta",
+    "description": "A simple and delicious pasta dish with fresh tomatoes and herbs.",
+    "ingredients": ["pasta", "tomato", "garlic", "onion", "olive oil", "basil", "salt", "pepper"],
+    "steps": [
+      "Boil water and cook pasta according to package directions.",
+      "Dice tomatoes, onion, and mince garlic.",
+      "Heat olive oil in a pan over medium heat.",
+      "Sauté onion and garlic until fragrant.",
+      "Add diced tomatoes and cook for 10 minutes.",
+      "Season with salt, pepper, and fresh basil.",
+      "Drain pasta and toss with the sauce.",
+      "Serve hot with grated parmesan if desired."
+    ],
+    "prepTimeMinutes": 25,
+    "difficulty": 1,
+    "category": "main",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r002",
+    "title": "Egg and Cheese Omelette",
+    "description": "A fluffy omelette filled with melted cheese, perfect for breakfast.",
+    "ingredients": ["egg", "cheese", "butter", "salt", "pepper", "milk"],
+    "steps": [
+      "Crack 3 eggs into a bowl and whisk with a splash of milk.",
+      "Season with salt and pepper.",
+      "Melt butter in a non-stick pan over medium heat.",
+      "Pour in the egg mixture and let it set slightly.",
+      "Add grated cheese on one half.",
+      "Fold the omelette and cook for another minute.",
+      "Slide onto a plate and serve."
+    ],
+    "prepTimeMinutes": 10,
+    "difficulty": 1,
+    "category": "breakfast",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r003",
+    "title": "Chicken Caesar Salad",
+    "description": "A classic Caesar salad with grilled chicken, croutons, and parmesan.",
+    "ingredients": ["chicken", "lettuce", "parmesan", "croutons", "lemon", "garlic", "olive oil", "egg"],
+    "steps": [
+      "Season chicken breast with salt and pepper.",
+      "Grill or pan-fry the chicken until cooked through.",
+      "Wash and chop the lettuce into bite-sized pieces.",
+      "Make dressing: mix olive oil, lemon juice, minced garlic, and egg yolk.",
+      "Slice the chicken and arrange over lettuce.",
+      "Top with croutons and shaved parmesan.",
+      "Drizzle with Caesar dressing and serve."
+    ],
+    "prepTimeMinutes": 20,
+    "difficulty": 2,
+    "category": "salad",
+    "isVegetarian": false,
+    "imageUrl": ""
+  },
+  {
+    "id": "r004",
+    "title": "Banana Pancakes",
+    "description": "Healthy and easy pancakes made with ripe bananas.",
+    "ingredients": ["banana", "egg", "flour", "milk", "sugar", "butter"],
+    "steps": [
+      "Mash ripe bananas in a bowl.",
+      "Add eggs, milk, and sugar. Mix well.",
+      "Gradually add flour and stir until smooth.",
+      "Heat a non-stick pan with a little butter.",
+      "Pour small amounts of batter to form pancakes.",
+      "Cook until bubbles appear, then flip.",
+      "Serve with honey or maple syrup."
+    ],
+    "prepTimeMinutes": 15,
+    "difficulty": 1,
+    "category": "breakfast",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r005",
+    "title": "Mediterranean Vegetable Stir-Fry",
+    "description": "A colorful mix of fresh vegetables with Mediterranean spices.",
+    "ingredients": ["pepper", "onion", "tomato", "garlic", "olive oil", "mushroom", "salt", "herbs"],
+    "steps": [
+      "Wash and slice all vegetables.",
+      "Heat olive oil in a large pan or wok.",
+      "Add onion and garlic, sauté until soft.",
+      "Add peppers and mushrooms, cook for 5 minutes.",
+      "Add tomatoes and season with salt and herbs.",
+      "Stir-fry for another 3-4 minutes.",
+      "Serve as a side dish or over rice."
+    ],
+    "prepTimeMinutes": 20,
+    "difficulty": 1,
+    "category": "main",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r006",
+    "title": "Grilled Cheese Sandwich",
+    "description": "A crispy, golden grilled cheese sandwich. Simple and satisfying.",
+    "ingredients": ["bread", "cheese", "butter"],
+    "steps": [
+      "Butter one side of each bread slice.",
+      "Place cheese between the unbuttered sides.",
+      "Heat a pan over medium heat.",
+      "Place the sandwich buttered-side down.",
+      "Cook until golden brown, about 3 minutes.",
+      "Flip and cook the other side until cheese melts.",
+      "Cut in half and serve."
+    ],
+    "prepTimeMinutes": 10,
+    "difficulty": 1,
+    "category": "main",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r007",
+    "title": "Simple Fruit Salad",
+    "description": "A refreshing mix of seasonal fruits with a hint of lemon.",
+    "ingredients": ["apple", "banana", "orange", "grape", "lemon", "sugar"],
+    "steps": [
+      "Wash and peel all fruits as needed.",
+      "Cut fruits into bite-sized pieces.",
+      "Place in a large bowl.",
+      "Squeeze fresh lemon juice over the fruits.",
+      "Add a little sugar if desired.",
+      "Toss gently and refrigerate for 15 minutes.",
+      "Serve chilled."
+    ],
+    "prepTimeMinutes": 15,
+    "difficulty": 1,
+    "category": "dessert",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r008",
+    "title": "Chicken Fried Rice",
+    "description": "A quick and flavorful fried rice with chicken and vegetables.",
+    "ingredients": ["rice", "chicken", "egg", "carrot", "onion", "garlic", "soy sauce", "oil"],
+    "steps": [
+      "Cook rice and let it cool (or use leftover rice).",
+      "Dice chicken, carrot, and onion.",
+      "Heat oil in a wok over high heat.",
+      "Scramble eggs and set aside.",
+      "Cook chicken until golden, then add vegetables.",
+      "Add the cool rice and soy sauce.",
+      "Stir-fry everything together for 3-4 minutes.",
+      "Add scrambled eggs back and mix well.",
+      "Serve hot."
+    ],
+    "prepTimeMinutes": 25,
+    "difficulty": 2,
+    "category": "main",
+    "isVegetarian": false,
+    "imageUrl": ""
+  },
+  {
+    "id": "r009",
+    "title": "Chocolate Banana Smoothie",
+    "description": "A creamy and indulgent smoothie with chocolate and banana.",
+    "ingredients": ["banana", "milk", "cocoa", "sugar", "ice"],
+    "steps": [
+      "Peel and slice the banana.",
+      "Add banana, milk, cocoa powder, and sugar to a blender.",
+      "Add a few ice cubes.",
+      "Blend until smooth and creamy.",
+      "Pour into a glass and serve immediately."
+    ],
+    "prepTimeMinutes": 5,
+    "difficulty": 1,
+    "category": "dessert",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r010",
+    "title": "Garlic Butter Shrimp",
+    "description": "Quick pan-seared shrimp in a rich garlic butter sauce.",
+    "ingredients": ["shrimp", "garlic", "butter", "lemon", "parsley", "salt", "pepper", "oil"],
+    "steps": [
+      "Clean and devein the shrimp.",
+      "Season with salt and pepper.",
+      "Heat oil and butter in a large pan.",
+      "Add minced garlic and cook for 30 seconds.",
+      "Add shrimp in a single layer.",
+      "Cook 2 minutes per side until pink.",
+      "Squeeze lemon juice and garnish with parsley.",
+      "Serve immediately with bread or rice."
+    ],
+    "prepTimeMinutes": 15,
+    "difficulty": 2,
+    "category": "main",
+    "isVegetarian": false,
+    "imageUrl": ""
+  },
+  {
+    "id": "r011",
+    "title": "Caprese Salad",
+    "description": "A fresh Italian salad with mozzarella, tomatoes, and basil.",
+    "ingredients": ["tomato", "mozzarella", "basil", "olive oil", "salt", "pepper"],
+    "steps": [
+      "Slice tomatoes and mozzarella into even rounds.",
+      "Arrange alternating slices on a plate.",
+      "Tuck fresh basil leaves between slices.",
+      "Drizzle with olive oil.",
+      "Season with salt and pepper.",
+      "Serve immediately."
+    ],
+    "prepTimeMinutes": 10,
+    "difficulty": 1,
+    "category": "salad",
+    "isVegetarian": true,
+    "imageUrl": ""
+  },
+  {
+    "id": "r012",
+    "title": "Beef Tacos",
+    "description": "Savory ground beef tacos with fresh toppings.",
+    "ingredients": ["beef", "onion", "tomato", "lettuce", "cheese", "tortilla", "garlic", "spices"],
+    "steps": [
+      "Brown ground beef in a skillet with diced onion.",
+      "Add minced garlic and taco spices.",
+      "Cook until well seasoned, about 8 minutes.",
+      "Warm tortillas in a pan or microwave.",
+      "Dice tomatoes and shred lettuce.",
+      "Fill tortillas with beef mixture.",
+      "Top with lettuce, tomato, and cheese.",
+      "Serve with salsa if desired."
+    ],
+    "prepTimeMinutes": 20,
+    "difficulty": 2,
+    "category": "main",
+    "isVegetarian": false,
+    "imageUrl": ""
+  }
+]

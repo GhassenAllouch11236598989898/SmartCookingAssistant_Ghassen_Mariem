@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "267947338648",
+    "firebase_url": "https://smart-cooking-assistant-93c09-default-rtdb.firebaseio.com",
+    "project_id": "smart-cooking-assistant-93c09",
+    "storage_bucket": "smart-cooking-assistant-93c09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267947338648:android:c46cdcbd09304768e959ed",
+        "android_client_info": {
+          "package_name": "com.smartcooking.tp111"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWszezgicDce0Ul6ij_mXRX-k_qeY1En0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

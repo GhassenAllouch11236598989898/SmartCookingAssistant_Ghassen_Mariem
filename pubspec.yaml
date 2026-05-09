@@ -1,0 +1,61 @@
+name: tp111
+description: "Smart Cooking Assistant - A mobile app that helps users scan ingredients, extract text from food labels, and suggest recipes using ML Kit."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # ML Kit Services
+  google_mlkit_image_labeling: ^0.14.0
+  google_mlkit_text_recognition: ^0.15.0
+  google_mlkit_language_id: ^0.13.0
+  google_mlkit_translation: ^0.13.1
+
+  # Image Picking
+  image_picker: ^1.1.2
+
+  # Local Storage
+  shared_preferences: ^2.3.3
+
+  # SQLite Database
+  sqflite: ^2.4.1
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.1
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+
+  # Feedback
+  vibration: ^2.0.0
+  audioplayers: ^6.1.0
+
+  # UI Helpers
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  firebase_core: ^4.7.0
+  firebase_auth: ^6.4.0
+  firebase_database: ^12.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/sounds/
+    - assets/images/
+    - lib/data/recipe_dataset.json
